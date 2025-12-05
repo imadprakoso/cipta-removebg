@@ -140,7 +140,7 @@ function App() {
             Remove<span className="text-indigo-600 dark:text-indigo-400">Background</span>
         </h1>
         <p className="text-gray-600 dark:text-gray-400 text-sm md:text-lg mt-2 text-center">
-            AI-Powered Transparency Tool by Cipta Digital
+            AI-Powered Transparency Tool by imadprakoso
         </p>
         
         {/* STATUS BADGE */}
@@ -236,7 +236,7 @@ function App() {
       
       {/* Footer */}
       <div className="mt-8 md:mt-12 text-gray-400 dark:text-gray-500 text-xs text-center">
-        &copy; 2024 Cipta Digital AI. All rights reserved.
+        &copy; 2025 Cipta Digital AI. All rights reserved.
       </div>
 
     </div>
